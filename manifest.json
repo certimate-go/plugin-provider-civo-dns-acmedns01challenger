@@ -1,0 +1,14 @@
+{
+  "version": "0.1.0",
+  "provider_type": "civo-dns",
+  "access_provider_type": "civo-dns",
+  "capability": "dns",
+  "protocol_version": 4,
+  "binary": "civo-dns.exe",
+  "icon": "icon.svg",
+  "usages": [
+    "dns"
+  ],
+  "display_name_key": "plugin.civo-dns.name",
+  "description": "ACME DNS-01 via Civo."
+}

@@ -1,0 +1,6 @@
+{
+  "plugin.civo-dns.name": "Civo",
+  "plugin.civo-dns.description": "ACME DNS-01 via Civo.",
+  "plugin.civo-dns.access.token": "Authentication token",
+  "plugin.civo-dns.config.httpTimeout": "API request timeout in seconds"
+}
